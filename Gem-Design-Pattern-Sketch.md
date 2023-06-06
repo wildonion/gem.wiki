@@ -1,1 +1,0 @@
-backend design pattern sketch, ERD schemas using freeform.
