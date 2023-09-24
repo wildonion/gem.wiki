@@ -1,4 +1,5 @@
 ```
+refer to https://github.com/wildonion/penpineappleapplepen/blob/main/src/lib.rs for a comprehensive tlps
 =======================
 COMMUNICATION PROTOCOLS
 =======================
