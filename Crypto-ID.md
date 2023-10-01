@@ -1,4 +1,4 @@
-# **How to Build a new Crypto ID?**
+# **🔑 How to Build a new Crypto ID?**
 
 Basically the process of generating a Crypto ID can be done by calling the `/user/cid/build` API in which the `username` and `device_id` fields must be passed to the API.
 
