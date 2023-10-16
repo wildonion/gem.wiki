@@ -1,5 +1,7 @@
 # **🔑 How to Build a new Crypto ID?**
 
+> * 🪙 **ECDSA-secp256k1** based cryptoghrapy algorithm in [wallexerr](https://crates.io/crates/wallexerr) is being used to generate a unique crypto Id for each user to allow them to sign and verify in-game on-chain based operations and API calls with their own private keys using **[web3](https://crates.io/crates/web3)**.
+
 Basically the process of generating a Crypto ID can be done by calling the `/user/cid/build` API in which the `username` and `device_id` fields must be passed to the API.
 
 Conse doesn't use the inputs inside the request body of the `/user/cid/build` API as the seed phrase to build the Crypto ID, instead it uses a random 12 words **mnemonic** as the seed phrase to build the ID.
