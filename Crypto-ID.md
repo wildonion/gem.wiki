@@ -1,6 +1,6 @@
 # **🔑 How to Build a new Crypto ID?**
 
-> * 🪙 **ECDSA-secp256k1** based cryptoghrapy algorithm in [wallexerr](https://crates.io/crates/wallexerr) is being used to generate a unique crypto Id for each user to allow them to sign and verify in-game on-chain based operations and API calls with their own private keys using **[web3](https://crates.io/crates/web3)**.
+> 🪙 **ECDSA-secp256k1** based cryptoghrapy algorithm in [wallexerr](https://crates.io/crates/wallexerr) is being used to generate a unique crypto Id for each user to allow them to sign and verify in-game on-chain based operations and API calls with their own private keys using **[web3](https://crates.io/crates/web3)**.
 
 Basically the process of generating a Crypto ID can be done by calling the `/user/cid/build` API in which the `username` and `device_id` fields must be passed to the API.
 
