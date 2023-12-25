@@ -1,15 +1,13 @@
 
-# **Crypto ID**
-
 we'll explain what Crypto ID is, the structure of it, how is being used in overall and finally build a new one.
 
 # **What is it?**
 
-**CID** or Crypto ID in general, is a **Secp256k1** (same one used in **EVM** based blockchains) ****based **digital signature** used as a **unique ID** for all **Conse** users which allows them to **sign** any in-game(app) operations like depositing, withdrawal and transferring conse digital assets.
+**CID** or Crypto ID in general, is a **Secp256k1** (same one used in **EVM** based blockchains) based **digital signature** used as a **unique Id** for all **Conse** users which allows them to **sign** any in-game(app) operations like depositing, withdrawal and transferring conse digital assets, so the whole security of digital assets in **Conse** depends on the whole security of the Blockchain technology!
 
 # **Structure**
 
-Crypto Id is the public key of ECDSA with secp256k1 curve keypair used to verify the incoming signatures to the server signed by its private key.
+Crypto Id is the public key of RSA based ECDSA with secp256k1 curve keypair used to verify the incoming signatures to the server signed by its private key.
 
 A Crypto Id in **Conse** consists of three sets of hex characters namely `secp256k1_public_key`, `secp256k1_secret_key` and `secp256k1_public_address` which are the public key, secret key and `keccak256` of public key respectively.
 
@@ -22,7 +20,7 @@ In a cryptographical sense, any player that wants to call a very high secure API
 
 # **🔑 How to Build a new Crypto Id?**
 
-> 🪙 **ECDSA-secp256k1** based cryptoghrapy algorithm in [wallexerr](https://crates.io/crates/wallexerr) is being used to generate a unique crypto Id for each user to allow them to sign and verify in-game on-chain based operations and API calls with their own private keys using **[web3](https://crates.io/crates/web3)**.
+> 🪙 RSA based **ECDSA-secp256k1** cryptoghrapy algorithm in [wallexerr](https://crates.io/crates/wallexerr) is being used to generate a unique crypto Id for each user to allow them to sign and verify in-game on-chain based operations and API calls with their own private keys using **[web3](https://crates.io/crates/web3)**.
 
 Basically the process of generating a Crypto Id can be done by calling the `/user/cid/build` API in which the `username` and `device_id` fields must be passed to the API.
 
