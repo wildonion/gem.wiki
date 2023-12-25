@@ -10,7 +10,7 @@ We'll explain what Crypto Id is, the structure of it, how is being used in overa
 
 # **Structure**
 
-> 🪙 **RSA** based **ECDSA-Secp256k1** cryptoghrapy algorithm in wallexerr is being used to generate a unique crypto Id for each user to allow them to sign and verify in-game on-chain based operations and API calls with their own private keys using web3.
+> 🪙 **RSA** based **ECDSA-Secp256k1** cryptoghrapy algorithm in wallexerr is being used to generate a unique Crypto Id for each user to allow them to sign and verify in-game(app) on-chain based operations and API calls with their own private keys using web3.
 > 
 
 Crypto Id is the public key of **RSA** based **ECDSA** with **Secp256k1** curve keypair used to verify the incoming signatures to the server signed by its private key.
