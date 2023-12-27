@@ -15,7 +15,7 @@ We'll explain what Crypto Id is, the structure of it, how is being used in overa
 
 Crypto Id is the public key of **RSA** based **ECDSA** with **Secp256k1** curve keypair used to verify the incoming signatures to the server signed by its private key.
 
-A Crypto Id in **Conse** consists of three sets of hex characters namely `Secp256k1_public_key`, `Secp256k1_secret_key` and `Secp256k1_public_address` which are the public key, secret key and `keccak256` of public key respectively.
+A Crypto Id in **Conse** consists of three sets of hex characters namely `Secp256k1_public_key`, `Secp256k1_secret_key` and `Secp256k1_public_address` which are the public key, secret key and `keccak256` of public key address respectively.
 
 **Conse** is using the `wallexerr` crate to generate a `Secp256k1` Crypto Id, the crate supports RSA based cryptography wallets based on **ECC** curves like `Secp256k1`, `secp256r1` and `Ed25519`.
 Refer to https://crates.io/crates/wallexerr for more info.
