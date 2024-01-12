@@ -6,7 +6,7 @@ this actor will be called whenever a new event data want to be broadcasted to ot
 
 ## My Name Is Subscriber Actor!
 
-this actor must be started in a place where the HTTP server is being started and passed as a safe shared data to the HTTP `app_data()` method so we can extract it and send message to it to receive new event data as a notification. basically inside the `started()` method of this acotr an interval will be executed in which an async method is being executed periodically inside a `tokio::spawn()` threadpool, the codes inside that async method must be the logic of subscribing to redis pubsub channel related to new event data constantly, once we receive the data we can update db records or notify other actors with newly event data using `actix-broker` crate which allows actors to talk to each other using a topic based local pubsub pattern.
+this actor must be started in a place where the HTTP server is being started and passed as a safe shared data to the HTTP `app_data()` method so we can extract it and send message to it to receive new event data as a notification. basically inside the `started()` method of this acotr an interval will be executed in which an async method is being executed periodically inside a `tokio::spawn()` threadpool, the codes inside that async method must be the logic of constant subscribing to redis pubsub channel related to new event data using `while let Some(...)` syntax, once we receive the data we can update db records or notify other actors with newly event data using `actix-broker` crate which allows actors to talk to each other using a topic based local pubsub pattern.
 
 ## But How 2 Send Notifications 2 Client?
 
