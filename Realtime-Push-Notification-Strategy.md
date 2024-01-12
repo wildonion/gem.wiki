@@ -2,12 +2,6 @@ in order to update different parts of the app on any new events affected by db u
 
 > both **publisher/subscriber** actor can be a server or client or be in a server or client which **publishes/subscribes** to new event data **to/from** a pubsub channel.
 
-> actor scubscription stream handler worker threadpool 
-    ws stream handler trait, mpsc receiver streamer, tcp based stream handler like
-    tcp/groc listener and redis using interval loop, tokio::spawn, while let some syntax 
-    to receive bytes from tcp and local based receivers like redis and mpsc by subscribing 
-    to related channel to decode them from data types: multipart, payload, json value, chunk bytes, 
-    bson, protobuf to json value or structure 
 
 ## ✍🏼 My Name Is Publisher Actor!
 
