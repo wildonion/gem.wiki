@@ -1,5 +1,7 @@
 in order to update different parts of the app on any new events affected by db updates I've used actor design patterns and TCP based pubsub pattern like so:
 
+> both **publisher/subscriber** actor can be a server or client or be in a server or client which **publishes/subscribes** to new event data **to/from** a pubsub channel.
+
 ## ✍🏼 My Name Is Publisher Actor!
  
 this actor will be called whenever a new event data want to be broadcasted to other parts of the app, in these situations we'll publish new event data to a redis pubsub channel constantly until a subscriber receives it. I'm using `actix-redis` crate to do so.
@@ -13,4 +15,3 @@ this actor must be started in a place where the HTTP server is being started and
 there must be either a websocket route or HTTP api which can be called to send message to the subscriber actor to receive new event data related to the passed in client id (`user_id`), in the case of HTTP api, the api must be invoked periodically from the client to receive new event data constantly but since websockets are full-duplex connections there is no need to invoke the route as long as the connection is open. I've used an HTTP api to receive notifications since it uses less traffics and server loads!
 **note** that in the case of websocket logic server actor must send the received new event data to the related ws session actor. 
 
-> both **publisher/subscriber** actor can be a server or client or be in a server or client which **publishes/subscribes** to new event data **to/from** a pubsub channel.
