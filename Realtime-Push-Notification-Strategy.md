@@ -1,6 +1,6 @@
 in order to update different parts of the app on any new events affected by db updates I've used actor design patterns and TCP based pubsub pattern like so:
 
-> both **publisher/subscriber** actor can be a server or client or be in a server or client which **publishes/subscribes to** new event data **to/from** a pubsub channel, basically streaming over a TCP based source like tokio tcp, redis, actix websocket, tonic gRPC can be done by iterating over the opned socket stream using `while let Some(...)` syntax inside a `tokio::spawn()` to accept inomcing data in form of **utf8** bytes which can be packed into a `data: Protobuf`, `payload: Multipart`, `stream: Payload`.
+> both **publisher/subscriber** actor can be a server or client or both be in a server or a client each of which **publishes/subscribes to** new event data **to/from** a pubsub channel and basically they're the very first strucutre of realtime streaming over a TCP based source like tokio tcp, redis, actix websocket and tonic gRPC that can be done by iterating constantly over the opned socket stream using `while let Some(...)` syntax inside a `tokio::spawn()` to accept inomcing data using the subscriber or send data using the publisher in form of **utf8** bytes which can be packed into a `data: Protobuf`, `payload: Multipart`, `stream: Payload`.
 
 
 ## ✍🏼 My Name Is Publisher Actor!
